@@ -220,8 +220,8 @@ Discord has a select number of tag icons that server administrators can set for 
 | ----------------------------------- | ----------------------------------- | ----------------------------------- | ----------------------------------- | ----------------------------------- |
 | <img src="/assets/guilds/41.svg" /> | <img src="/assets/guilds/40.svg" /> | <img src="/assets/guilds/39.svg" /> | <img src="/assets/guilds/38.svg" /> | <img src="/assets/guilds/37.svg" /> |
 | <img src="/assets/guilds/36.svg" /> | <img src="/assets/guilds/35.svg" /> | <img src="/assets/guilds/34.svg" /> | <img src="/assets/guilds/33.svg" /> | <img src="/assets/guilds/32.svg" /> |
-| <img src="/assets/guilds/31.svg" /> | <img src="/assets/guilds/30.svg" /> | <img src="/assets/guilds/29.svg" /> | <img src="/assets/guilds/28.svg" /> | <img src="/assets/guilds/27.svg" /> |
-| <img src="/assets/guilds/26.svg" /> | <img src="/assets/guilds/25.svg" /> | <img src="/assets/guilds/24.svg" /> | <img src="/assets/guilds/23.svg" /> | <img src="/assets/guilds/22.svg" /> |
+| <img src="/assets/guilds/31.svg" /> | <img src="/assets/guilds/30.svg" /> | <img src="/assets/guilds/24.svg" /> | <img src="/assets/guilds/23.svg" /> | <img src="/assets/guilds/22.svg" /> |
+| <img src="/assets/guilds/26.svg" /> | <img src="/assets/guilds/25.svg" /> | <img src="/assets/guilds/29.svg" /> | <img src="/assets/guilds/28.svg" /> | <img src="/assets/guilds/27.svg" /> |
 
 **Free Tag Icons (Free with Server Tags perk)**
 | 1                                   | 2                                   | 3                                   | 4                                   | 5                                   |
