@@ -2,7 +2,7 @@
 
 A collection featuring every badge on Discord!
 
-Discord badges are epic-looking achievements to make your profile look cool. They are given out by Discord for various reasons, such as being a Nitro subscriber, being a Discord partner, or being a Discord staff member, etc. This collection features every badge on Discord for both staff/bot accounts and user accounts. This was made by **dominikdev**.
+Discord badges are epic-looking achievements to make your profile look cool. They are given out by Discord for various reasons, such as being a Nitro subscriber, being a Discord Partner, or being a Discord Staff member, etc. This collection features every badge on Discord for both staff/bot accounts and user accounts. This was made by **dominikdev**.
 
 ## Table of Contents
 
@@ -31,7 +31,7 @@ Discord badges are epic-looking achievements to make your profile look cool. The
 | Last Meadow Online                               | <img  src="/assets/last-meadow.png" >     | ❌          | Start the Last Meadow Online game and complete the required selections and you will get the badge. Unlockable during Discord's 2026 April Fools event. | (Unknown)
 | Orbs Apprentice                               | <img  src="/assets/orb.svg" href="https://cdn.discordapp.com/assets/content/615334270467aa3d5adc86cc67efee89f8380a87b945a96e89ec2eb37c27993d.png" >     | ✅          | Once you complete a quest rewarding Orbs, you can purchase the badge from the "Orbs Shop" section in the Shop (costs 120 Orbs).                                                                                                   | (Unknown)      |
 | Completed a Quest                                          | <img  src="/assets/quest.svg" href="https://cdn.discordapp.com/assets/content/efabf8f8c11ca24367db548cf7d80781f6731406d6e2486eba23e3a7d411093e.svg" >     | ✅          | After completing a promotional quest in the Quests tab.                                                                                                  | (Unknown)      |
-| A clown, for a limited time                                | <img  src="/assets/special/discord-lootbox.svg" href="https://discord.com/assets/971cfe4aa5c0582000ea.svg" >            | ❌          | Unlock all Lootbox rewards during Discord's 2024 April Fools event and select the avatar decoration as your main decoration.                             | (Unknown)      |
+| A clown, for a limited time                                | <img  src="/assets/special/discord-lootbox.svg" href="https://discord.com/assets/971cfe4aa5c0582000ea.svg" >            | ❌          | Unlock all Lootbox rewards during Discord's 2024 April Fools event and select the avatar decoration as your main decoration. This badge is removed and no longer be shown.                              | (Unknown)      |
 | Originally known as                                         | <img  src="/assets/username.svg" href="https://cdn.discordapp.com/assets/content/3c7a8fe42e29988ea70dcf2046d514895968d53e1581de465d32d822fdf42199.svg" >  | ❌          | When changing to the new username system, it is required that the person has a unique username tag, e.g., TAG#0000 (Can be hidden)                   | (Unknown)      |
 | HypeSquad Events                                           | <img  src="/assets/hype-squad-events.svg" href="https://discord.com/assets/e666a84a7a5ea2abbbfa73adf22e627b.svg" >       | ❌          | User had to attend/represent Discord on events (Closed and won't ever return).                                                                         | 4 (2^2)        |
 | HypeSquad Brilliance                                       | <img  src="/assets/hype-squad-brilliance.svg" href="https://discord.com/assets/ec8e92568a7c8f19a052ef42f862ff18.svg" >   | ❌           | Taking the HypeSquad [Test](https://discord.com/hypesquad) (Removed).                                                                                   | 128 (2^7)      |
@@ -54,7 +54,7 @@ Discord badges are epic-looking achievements to make your profile look cool. The
 | Title                              | Badge                                                                                                                  | Obtainable? | Earned by                                                                                                                | Flag            |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------ | --------------- |
 | Supports Commands                  | <img  src="/assets/supports-commands.svg" href="https://discord.com/assets/498591d63b352256a1bf18061eff9d57.svg">       | ✅          | Bot must use [application commands](https://discord.com/blog/welcome-to-the-new-era-of-discord-apps) to earn this badge. | 524288 (2^19)  |
-| Uses Automod                       | <img  src="/assets/automod.svg" href="https://discord.com/assets/8599b8b3d7917b5e7180e898a835f780.svg">                | ✅          | 100 active Automod rules created.                                                                                        | 16777216 (2^24) |
+| Uses AutoMod                       | <img  src="/assets/automod.svg" href="https://discord.com/assets/8599b8b3d7917b5e7180e898a835f780.svg">                | ✅          | 100 active AutoMod rules created.                                                                                        | 16777216 (2^24) |
 | This server has _App Name_ premium | <img  src="/assets/premium-bot.png" href="https://cdn.discordapp.com/badge-icons/d2010c413a8da2208b7e4f35bd8cd4ac.png"> | ✅          | Given to premium APPS on the server that bought premium using Discord's in-app purchase option.                           | (Unknown)       |
 
 ## Gifting Badges
@@ -183,7 +183,7 @@ A leveled badge earned by throwing Orbs into The Void. Currently rolling out to 
 | Server Boosting (1 Year & 6 Months) | <img  src="/assets/boosts/discord-boost-8.svg" href="https://discord.com/assets/c6d88d1d12afe03bdc4ebb747f8d196b.svg" > | Boosting a Discord server for 1 year and 6 months straight. |
 | Server Boosting (2 Years)           | <img  src="/assets/boosts/discord-boost-9.svg" href="https://discord.com/assets/d96ed283b74de75692487b7499fb8d09.svg" > | Boosting a Discord server for 2 years straight.             |
 
-# Server Badges
+# Server/Guild Badges
 
 | Title                      | Badge                                                                              | Dark theme                                                                       | Obtainable?               | Earned by                                                                                                           |
 | -------------------------- | ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------- |
@@ -198,25 +198,25 @@ A leveled badge earned by throwing Orbs into The Void. Currently rolling out to 
 | Boosted Server Level 1     | <img width="52.7px" height= "60px" src="/assets/server/boost-1.svg" />              |                                                                                  | ✅                        | Given to servers that have 1 boost level.                                                                           |
 | Boosted Server Level 2     | <img width="52.7px" height= "60px" src="/assets/server/boost-2-dark.svg" />          | <img width="52.7px" height= "60px" src="/assets/server/boost-2-light.svg" />       | ✅                        | Given to servers that have 2 boost level.                                                                           |
 | Boosted Server Level 3     | <img width="52.7px" height= "60px" src="/assets/server/boost-3-dark.svg" />          | <img width="52.7px" height= "60px" src="/assets/server/boost-3-light.svg" />       | ✅                        | Given to servers that have 3 boost level.                                                                           |
-| Server Owner               | <img width="60" height= "52.7px" src="/assets/server/crown.svg" />                 |                                                                                  | ✅                        | Giving to the owner upon creating the server. Can be removed by giving Administrator to a hoisted role.                     |
+| Server Owner               | <img width="60" height= "52.7px" src="/assets/server/crown.svg" />                 |                                                                                  | ✅                        | Giving to the server owner upon creating the server. Can be removed by giving Administrator to a hoisted role.                     |
 | I'm new here, say hi!      | <img width="52.7px" height= "60px" src="/assets/server/new-here.svg" />             |                                                                                  | ✅                        | Given to new members on a Community enabled server. The badge stays next to your username for a week after joining. |
 
 # Special Flairs
 
 | Title                | Badge                                                                                         | Obtainable? | Earned by                                                       |
 | -------------------- | --------------------------------------------------------------------------------------------- | ----------- | --------------------------------------------------------------- |
-| Official             | <img  src="/assets/special/official.svg" />                                                   | ❌          | Reserved for Discord Official System or Automod messages. (New) |
-| System               | <img  src="/assets/special/system.svg" />                                                     | ❌          | Reserved for Discord System or Automod messages. (Old)          |
+| Official             | <img  src="/assets/special/official.svg" />                                                   | ❌          | Reserved for Discord Official System or AutoMod messages. (New) |
+| System               | <img  src="/assets/special/system.svg" />                                                     | ❌          | Reserved for Discord System or AutoMod messages. (Old)          |
 | Server               | <img  src="/assets/special/server.svg" />                                                     | ✅          | Reserved by a "webhook" by following a channel.                 |
 | Verified Bot/App     | <img  src="/assets/special/verified-bot.svg" /> <img  src="/assets/special/verified-app.svg" /> | ✅          | Obtained by a verified app.                                     |
 | Bot/App              | <img  src="/assets/special/bot.svg" /> <img  src="/assets/special/app.svg" />                 | ✅          | Obtained by an unverified app.                                  |
-| Beta                 | <img  src="/assets/special/beta.svg" />                                                       | ❌          | Reserved for in beta features (Also off center).                |
+| Beta                 | <img  src="/assets/special/beta.svg" />                                                       | ❌          | Reserved for in Beta features (Also off center).                |
 | AI                   | <img  src="/assets/special/light-ai.svg" /> <img  src="/assets/special/dark-ai.svg" />          | ❌          | Only for the Clyde AI bot.                                      |
 | OP (Original Poster) | <img  src="/assets/special/original-poster.svg" />                                             | ✅          | Given to the original poster of a forum post.                   |
 
 # Tag Icons
 
-Discord has a select number of tag icons that server administrators can set for their server tag, these icons can vary from animals, to plants, to random cool designs! Changing a server's tag icon won't unequip the server tag from users. There's a total of 30 selectable tags, with 20 being from badge packs.
+Discord has a select number of tag icons that server administrators can set for their server tag. These icons can vary from animals, to plants, to random cool designs! Changing a server's tag icon won't unequip the server tag from users. There's a total of 30 selectable tags, with 20 being from badge packs (can all be color customized).
 
 **Badge Pack Icons (3+ Boosts and purchased separately)** <br>
 You must have the **Server Tag** perk enabled before purchasing these packs.
@@ -227,7 +227,7 @@ You must have the **Server Tag** perk enabled before purchasing these packs.
 | <img src="/assets/guilds/31.svg" /> | <img src="/assets/guilds/30.svg" /> | <img src="/assets/guilds/24.svg" /> | <img src="/assets/guilds/23.svg" /> | <img src="/assets/guilds/22.svg" /> |
 | <img src="/assets/guilds/26.svg" /> | <img src="/assets/guilds/25.svg" /> | <img src="/assets/guilds/29.svg" /> | <img src="/assets/guilds/28.svg" /> | <img src="/assets/guilds/27.svg" /> |
 
-**Free Tag Icons (Free with Server Tags perk)**
+**Free Tag Icons (Free with Server Tag perk)**
 | 1                                   | 2                                   | 3                                   | 4                                   | 5                                   |
 | ----------------------------------- | ----------------------------------- | ----------------------------------- | ----------------------------------- | ----------------------------------- | 
 | <img src="/assets/guilds/21.svg" /> | <img src="/assets/guilds/20.svg" /> | <img src="/assets/guilds/19.svg" /> | <img src="/assets/guilds/18.svg" /> | <img src="/assets/guilds/17.svg" /> |
